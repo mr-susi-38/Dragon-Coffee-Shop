@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragon Coffee Shop - Where Bold Flavors Meet Warm Community</title>
+    <meta name="description" content="Discover Dragon Coffee Shop - your cozy corner for ethically sourced coffee, handcrafted teas, and warm community moments in the city.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Dragon Coffee Shop</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Dragon Coffee Shop</h1>
+            <p>Where bold flavors meet warm community</p>
+            <button class="cta-button" onclick="scrollToSection('menu')">Explore Our Menu</button>
+        </div>
+        <div class="hero-image">
+            <div class="coffee-art"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Our Story</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Tucked away like a hidden treasure, our café blends the rich aroma of freshly roasted beans with an atmosphere that sparks conversation and creativity. Every cup is brewed with care, using ethically sourced coffee beans and perfected recipes that honor tradition while embracing innovation.</p>
+                    <p>From silky lattes and robust espressos to handcrafted teas and indulgent pastries, we serve more than drinks – we serve moments worth savoring. Whether you're here to work, unwind, or catch up with friends, Dragon Coffee Shop is your cozy corner in the city.</p>
+                </div>
+                <div class="about-image">
+                    <div class="coffee-beans"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-preview">
+        <div class="container">
+            <h2>Our Offerings</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <i class="fas fa-coffee"></i>
+                    <h3>Artisan Coffee</h3>
+                    <p>Ethically sourced beans, expertly roasted and brewed to perfection</p>
+                </div>
+                <div class="menu-item">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Handcrafted Teas</h3>
+                    <p>Curated selection of premium loose-leaf teas and herbal infusions</p>
+                </div>
+                <div class="menu-item">
+                    <i class="fas fa-cookie-bite"></i>
+                    <h3>Fresh Pastries</h3>
+                    <p>Daily baked goods, from flaky croissants to decadent desserts</p>
+                </div>
+            </div>
+            <button class="cta-button secondary" onclick="window.location.href='menu.html'">View Full Menu</button>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Visit Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Dragon Street<br>Coffee District, CD 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Mon - Fri: 7:00 AM - 8:00 PM<br>Sat - Sun: 8:00 AM - 9:00 PM</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>(555) 123-DRAGON</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" required></textarea>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Dragon Coffee Shop. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
